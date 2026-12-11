@@ -1,0 +1,4 @@
+numpy>=1.24,<3
+qiskit>=2.1,<3
+qiskit-aer>=0.17,<0.19
+mqt.bench>=2.4,<3

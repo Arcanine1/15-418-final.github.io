@@ -1,0 +1,46 @@
+{
+  "backend": "cuda",
+  "warmups": 0,
+  "validation_run": "sample",
+  "state_export_sample_indices": [
+    0
+  ],
+  "qubits": 22,
+  "gates": 8748946,
+  "seed": null,
+  "reference_options": {
+    "max_parallel_threads": 0,
+    "mode": "chunked",
+    "chunk_gate_limit": 100000,
+    "chunk_count": 88,
+    "run_timing_includes_chunk_setup": true,
+    "fusion_enable": true,
+    "enable_truncation": false
+  },
+  "reference_setup_s": 0.00016144899927894585,
+  "correctness": {
+    "passed": true,
+    "max_amplitude_error": 1.3908210405775024e-05,
+    "aer_run_wall_s": 179.63304806700035
+  },
+  "execution": {
+    "fusion": "scheduled_entanglement_groups",
+    "gate_kernel_launches": 56931,
+    "fused_groups": 23151,
+    "cuda_streams": 4
+  },
+  "samples": [
+    {
+      "cuda_kernel_s": 1.521693738,
+      "cuda_simulation_s": 1.628795233,
+      "cuda_process_wall_s": 5.721280146997742,
+      "aer_run_wall_s": 179.63304806700035
+    }
+  ],
+  "median_seconds": {
+    "cuda_kernel_s": 1.521693738,
+    "cuda_simulation_s": 1.628795233,
+    "cuda_process_wall_s": 5.721280146997742,
+    "aer_run_wall_s": 179.63304806700035
+  }
+}

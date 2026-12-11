@@ -1,0 +1,1 @@
+{"async_allocation":false,"cuda_streams":4,"final_groups":1,"fused_groups":10231,"fusion":"scheduled_entanglement_groups","gate_kernel_launches":27122,"gates":3712977,"groups_created":35,"kernel_seconds":0.063196647,"merge_kernel_launches":17,"qubits":18,"schedule_seconds":0.042740299,"scheduled":true,"simulation_seconds":0.105936946}

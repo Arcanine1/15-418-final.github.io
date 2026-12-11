@@ -1,0 +1,27 @@
+{
+  "qubits": 18,
+  "gates": 3712977,
+  "seed": null,
+  "qiskit_version": "2.6.2",
+  "aer_version": "0.18.4",
+  "reference": "Aer CPU, double, 1 thread, fusion disabled",
+  "correctness": {
+    "passed": true,
+    "max_amplitude_error": 3.087170653077128e-11,
+    "norm_error": 4.368635453388947e-10
+  },
+  "samples": [
+    {
+      "cpp_kernel_s": 238.8534675,
+      "cpp_simulation_s": 238.853654541,
+      "cpp_process_wall_s": 239.73099845799152,
+      "aer_run_wall_s": 720.6591815829743
+    }
+  ],
+  "median_seconds": {
+    "cpp_kernel_s": 238.8534675,
+    "cpp_simulation_s": 238.853654541,
+    "cpp_process_wall_s": 239.73099845799152,
+    "aer_run_wall_s": 720.6591815829743
+  }
+}
