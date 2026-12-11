@@ -19,7 +19,9 @@ There is no build step and no framework to install. All internal links are relat
 - `docs/index.html` — homepage with project overview, schedule, and report links.
 - `docs/proposal.html` — full web proposal with rendered math.
 - `docs/proposal.pdf` — your original final proposal PDF, unchanged.
-- `docs/milestone.html` and `docs/report.html` — report pages ready for future updates.
+- `docs/milestone.html` and `docs/milestone.pdf` — milestone report.
+- `docs/report.html` — full HTML final report, including equations, algorithms, figures, results tables, and PDF links.
+- `docs/report.pdf` — original final report PDF, unchanged.
 - `docs/style.css` — responsive styling shared by both pages.
 - `proposal.md` — editable proposal text and equations.
 - `update-proposal.py` — optional helper to regenerate the HTML article from Markdown.
@@ -46,6 +48,6 @@ Alternatively, edit `docs/proposal.html` directly. Replace `docs/proposal.pdf` s
 
 The PDF still contains its original project-URL placeholder. After deployment, add the published URL to your document and replace the PDF before submitting.
 
-## Add milestone and final reports
+## Update reports
 
-Replace the placeholder text in `docs/milestone.html` or `docs/report.html` with your report. Place PDFs and the poster in `docs/` and link to them from the appropriate page. Update the availability labels on the homepage when those reports are ready.
+Replace `docs/milestone.pdf` or `docs/report.pdf` when a revised report is ready. Keep the corresponding report page and homepage links up to date. To add a poster, place it in `docs/` and link to it from `docs/report.html`.

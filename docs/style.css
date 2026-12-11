@@ -30,3 +30,19 @@ a:focus-visible { outline: 2px solid #333; outline-offset: 4px; }
  .nav-link { white-space: nowrap; }
 }
 @media print { .nav { display: none; } .container { padding: 0; } }
+
+/* Final report */
+.report-contents { margin-bottom: 48px; padding: 24px; background: #f8f9fa; border: 1px solid #e0e0e0; }
+.report-contents ul { padding-left: 24px; margin-top: 8px; }
+.report-article h3 { font-size: 21px; margin: 32px 0 16px; color: #111; }
+.report-article [id] { scroll-margin-top: 90px; }
+.report-article figure { margin: 28px 0; }
+.report-article figure img { display: block; width: 100%; height: auto; }
+.report-article figcaption, .report-article caption { text-align: left; font-size: 14px; line-height: 1.6; color: #555; margin: 12px 0; }
+.report-article pre { overflow-x: auto; padding: 20px; background: #f8f9fa; border: 1px solid #e0e0e0; font-size: 14px; line-height: 1.6; }
+.report-article .table-scroll { overflow-x: auto; margin: 24px 0; }
+.report-article table { font-size: 14px; }
+.report-article caption { caption-side: bottom; }
+.report-article .equation { overflow-x: auto; text-align: center; padding: 12px 0; }
+.report-article math { vertical-align: middle; }
+.report-article #references a { overflow-wrap: anywhere; }
